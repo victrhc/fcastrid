@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Fc Astrid tú sabes que pdo</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="encabezado">
+        <h1>Astrid Feliz Cumpleaños</h1>
+    </div>
+
+    <div class="contenedor-carta">
+        <div class="sobre" id="sobre">
+            <div class="solapa"></div>
+            <div class="bolsillo"></div>
+            <div class="hoja">
+                <h2>¡Feliz cumple, Astrid!</h2>
+                <p>
+                    Astrid, cachorra, fan de los santiagos, de los perritos y de los gatitos, espero que tengas un día súper wow genial increible, este sip no se que decir bueno adiós...
+                </p>
+                <span class="firma">-Pues la mera verdura del caldo</span>
+            </div>
+        </div>
+        <p class="instruccion" id="instruccion">Haz clic en el sobre para abrir</p>
+    </div>
+    
+
+    <script>
+        const sobre = document.getElementById("sobre");
+        const instruccion = document.getElementById("instruccion");
+
+        sobre.addEventListener("click", () => {
+            sobre.classList.toggle("abierto");
+            if (sobre.classList.contains("abierto")) {
+                instruccion.textContent = "Haz clic para cerrar";
+            } else {
+                instruccion.textContent = "Haz clic en el sobre para abrir";
+            }
+        });
+    </script>
+</body>
+</html>
+
